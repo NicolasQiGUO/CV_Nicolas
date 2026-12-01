@@ -93,3 +93,7 @@ Clientèle VIP internationale, environnement exigeant ; sens du service, adaptat
 - e-Note : processus couvert = création (auparavant manuelle, par les achats), contrôle et comptabilisation dans SAP ;
   résultat formulé par Nico : « de plusieurs semaines à un traitement instantané » (sans « quasi »).
 - Réorientation Leasing → RPA : exemple à raconter à l'oral, ne plus l'écrire comme réalisation.
+
+## Mobilité (précisé le 2026-12-01)
+- Reste domicilié à Orléans, pas de déménagement prévu. Trajet quotidien Orléans–Paris pendant La Poste, BNP Paribas
+  et le MS ESSEC & Télécom Paris, pratiquement jamais en retard. En-tête : « Orléans | Mobilité Île-de-France ».
